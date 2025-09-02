@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: m2-budget-checker
+    env: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: streamlit run m2_budget_checker_app_2.py --server.port $PORT --server.address 0.0.0.0
